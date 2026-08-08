@@ -384,10 +384,9 @@
 
     const btnRow = document.createElement('div');
     btnRow.className = 'action-buttons';
-
-    // Airlifted Tanks only have Air Drop; everything else can at least try to Move.
+    
     btnRow.appendChild(mkBtn('Move', state.mode === 'move', () => chooseMode('move', null)));
-
+    
     if (piece.type === 'I') {
       const promoWrap = document.createElement('div');
       promoWrap.className = 'promote-row';
