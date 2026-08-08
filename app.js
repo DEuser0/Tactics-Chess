@@ -386,7 +386,7 @@
     btnRow.className = 'action-buttons';
 
     // Airlifted Tanks only have Air Drop; everything else can at least try to Move.
-    if (piece.type !== 'L') {
+    if (piece.type !== 'X') {
       btnRow.appendChild(mkBtn('Move', state.mode === 'move', () => chooseMode('move', null)));
     }
 
