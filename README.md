@@ -1,1 +1,1 @@
-# Tactics-Chess
+# modern chess
